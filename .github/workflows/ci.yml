@@ -112,6 +112,7 @@ jobs:
             test_args: >-
               -only-testing:CookeyTests/CookeyTests
               -only-testing:CookeyTests/DeepLinkTests
+              -only-testing:CookeyTests/LaunchBackendReachabilityCoordinatorTests
     defaults:
       run:
         working-directory: Frontend/Apple
